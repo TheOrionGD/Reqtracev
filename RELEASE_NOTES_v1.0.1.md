@@ -1,6 +1,6 @@
-# ReqStrata v1.0.1 — Enterprise Software Lifecycle & Bidirectional Traceability Platform
+# Reqtracev v1.0.1 — Enterprise Software Lifecycle & Bidirectional Traceability Platform
 
-We are thrilled to announce the official release of **ReqStrata v1.0.1** (`com.theoriongd.reqstrata`), the enterprise Android engineering platform designed to eliminate architectural drift across requirements, system specifications, database schemas, REST APIs, engineering task tracking, and quality assurance test suites.
+We are thrilled to announce the official release of **Reqtracev v1.0.1** (`com.theoriongd.Reqtracev`), the enterprise Android engineering platform designed to eliminate architectural drift across requirements, system specifications, database schemas, REST APIs, engineering task tracking, and quality assurance test suites.
 
 ---
 
@@ -38,7 +38,7 @@ We are thrilled to announce the official release of **ReqStrata v1.0.1** (`com.t
 
 | Metric / Attribute | Value |
 | :--- | :--- |
-| **Package ID** | `com.theoriongd.reqstrata` |
+| **Package ID** | `com.theoriongd.Reqtracev` |
 | **Version Name** | `1.0.1` |
 | **Version Code** | `2` |
 | **Minimum SDK** | Android 7.0 (API Level 24) |
@@ -62,7 +62,7 @@ We are thrilled to announce the official release of **ReqStrata v1.0.1** (`com.t
 ## 📦 Downloads & Verification
 
 - **Release APK**: [`app-release.apk`](https://github.com/TheOrionGD/REQUIREMENT2SYSTEM/releases/download/v1.0.1/app-release.apk)
-- **Direct GitHub Release**: [ReqStrata v1.0.1 on GitHub](https://github.com/TheOrionGD/REQUIREMENT2SYSTEM/releases/tag/v1.0.1)
+- **Direct GitHub Release**: [Reqtracev v1.0.1 on GitHub](https://github.com/TheOrionGD/REQUIREMENT2SYSTEM/releases/tag/v1.0.1)
 
 ---
 

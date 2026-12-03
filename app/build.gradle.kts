@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-  namespace = "com.theoriongd.reqstrata"
+  namespace = "com.theoriongd.reqtracev"
   compileSdk { version = release(36) { minorApiLevel = 1 } }
 
   defaultConfig {
-    applicationId = "com.theoriongd.reqstrata"
+    applicationId = "com.theoriongd.reqtracev"
     minSdk = 24
     targetSdk = 36
     versionCode = 2

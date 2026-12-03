@@ -1,4 +1,4 @@
-# Reqstrata — Enterprise Software Lifecycle & Bidirectional Traceability Platform
+# Reqtracev — Enterprise Software Lifecycle & Bidirectional Traceability Platform
 
 [![Android Platform](https://img.shields.io/badge/Platform-Android%2024%2B%20(API%2036)-3DDC84.svg?style=flat&logo=android&logoColor=white)](https://developer.android.com)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-7F52FF.svg?style=flat&logo=kotlin&logoColor=white)](https://kotlinlang.org)
@@ -8,9 +8,9 @@
 [![Architecture](https://img.shields.io/badge/Architecture-Clean%20Architecture%20%2B%20MVI%2FMVVM-orange.svg?style=flat)](https://developer.android.com/topic/architecture)
 [![Automated Tests](https://img.shields.io/badge/Tests-48%20Passed%20(Robolectric%20SDK%2034)-brightgreen.svg?style=flat)](https://robolectric.org)
 
-**Reqstrata** (`com.theoriongd.reqstrata`, version `1.0.1`, build `2`) is an enterprise-grade Android software engineering platform designed to eliminate the architectural disconnect between business requirements, system specifications, database schemas, REST APIs, engineering task tracking, and quality assurance testing.
+**Reqtracev** (`com.theoriongd.Reqtracev`, version `1.0.1`, build `2`) is an enterprise-grade Android software engineering platform designed to eliminate the architectural disconnect between business requirements, system specifications, database schemas, REST APIs, engineering task tracking, and quality assurance testing.
 
-By unifying **Role-Based Access Control (RBAC)** across five engineering personas, **Google Gemini Generative AI synthesis**, a **Dual-Engine Persistence Layer** (Local Room SQLite + MongoDB Atlas Stitch Cloud Sync), a **Mathematical 3D Cyberpunk Möbius Ribbon Visualizer**, and **Automated Bidirectional Traceability (RTM)**, Reqstrata provides an end-to-end environment where changes to a single requirement instantly propagate across architectural diagrams, database entities, API contracts, task queues, and automated test suites.
+By unifying **Role-Based Access Control (RBAC)** across five engineering personas, **Google Gemini Generative AI synthesis**, a **Dual-Engine Persistence Layer** (Local Room SQLite + MongoDB Atlas Stitch Cloud Sync), a **Mathematical 3D Cyberpunk Möbius Ribbon Visualizer**, and **Automated Bidirectional Traceability (RTM)**, Reqtracev provides an end-to-end environment where changes to a single requirement instantly propagate across architectural diagrams, database entities, API contracts, task queues, and automated test suites.
 
 ---
 
@@ -42,7 +42,7 @@ By unifying **Role-Based Access Control (RBAC)** across five engineering persona
 
 Modern software delivery regularly suffers from an engineering disconnect between functional requirements and production implementations. Specifications authored by business analysts often languish in word documents, while developers build API routes and database schemas that drift from original stakeholder intent. Concurrently, QA engineers write test suites without direct linkage to acceptance criteria, making it impossible to determine test coverage or the blast radius of a change request.
 
-**Reqstrata** solves this fragmentation through an integrated software lifecycle pipeline:
+**Reqtracev** solves this fragmentation through an integrated software lifecycle pipeline:
 
 1. **Structured Synthesis**: Product concepts are transformed into formal requirements with user stories, acceptance criteria, and quality metrics using Google Gemini AI models.
 2. **Architectural Derivation**: Requirements automatically feed Clean Architecture component decompositions, interactive UML diagrams, relational/document database schemas, and RESTful API contracts.
@@ -54,7 +54,7 @@ Modern software delivery regularly suffers from an engineering disconnect betwee
 
 ## System Architecture & Design Paradigms
 
-Reqstrata is engineered following strict **Clean Architecture** and **Unidirectional Data Flow (UDF / MVI-MVVM)** principles. The codebase is decoupled into four primary layers:
+Reqtracev is engineered following strict **Clean Architecture** and **Unidirectional Data Flow (UDF / MVI-MVVM)** principles. The codebase is decoupled into four primary layers:
 
 ```mermaid
 graph TD
@@ -104,7 +104,7 @@ graph TD
 ### Architectural Principles
 
 1. **Unidirectional Data Flow (UDF)**: The presentation layer observes read-only `StateFlow` instances (`currentUser`, `currentProject`, `currentRole`, `requirements`, `components`, `tasks`, `testSuites`). Mutations are dispatched through suspend functions that execute persistence operations before updating in-memory state.
-2. **Offline-First Persistence**: Mutations are written immediately to the local Room database (`reqstrata.db`), guaranteeing responsive interactions regardless of network quality. An asynchronous queue in `MongoBackgroundSyncService` mirrors updates to the MongoDB Atlas cluster.
+2. **Offline-First Persistence**: Mutations are written immediately to the local Room database (`Reqtracev.db`), guaranteeing responsive interactions regardless of network quality. An asynchronous queue in `MongoBackgroundSyncService` mirrors updates to the MongoDB Atlas cluster.
 3. **Decoupled Governance & Security**: Business logic and navigation are guarded by `CentralizedAuthorizationManager` and `ProjectAccessPolicy`. Data manipulations that breach privilege boundaries throw a typed `UnauthorizedDataAccessException`, while unauthorized navigation triggers `UnauthorizedNavigationException` and presents a dedicated boundary screen.
 4. **Deterministic Fallbacks**: External dependencies (Gemini AI generation, MongoDB Atlas cluster ping) implement deterministic, rule-based offline synthetic engines, ensuring full functionality and passing tests even in air-gapped environments.
 
@@ -112,7 +112,7 @@ graph TD
 
 ## Role-Based Access Control (RBAC) & Governance Matrix
 
-Access control in Reqstrata is **project-scoped**. A user can hold the `ARCHITECT` role in one project while acting as a `DEVELOPER` in another.
+Access control in Reqtracev is **project-scoped**. A user can hold the `ARCHITECT` role in one project while acting as a `DEVELOPER` in another.
 
 ### The 5 Project Roles
 
@@ -172,11 +172,11 @@ The table below reflects the exact permission boundaries implemented in `Project
 
 ## Master Application Screen Catalog (All 42 Screens)
 
-Reqstrata includes **42 dedicated screen destinations**, interconnected via centralized route constants in `AppRoutes.kt` and assembled at runtime in `DynamicNavGraphBuilder.kt`.
+Reqtracev includes **42 dedicated screen destinations**, interconnected via centralized route constants in `AppRoutes.kt` and assembled at runtime in `DynamicNavGraphBuilder.kt`.
 
 ```
 ========================================================================================
-REQSTRATA SCREEN TOPOLOGY MAP
+Reqtracev SCREEN TOPOLOGY MAP
 ========================================================================================
 
 [ Public & Auth Ecosystem ]
@@ -312,7 +312,7 @@ REQSTRATA SCREEN TOPOLOGY MAP
 
 ## Continuous 3D Cyberpunk Möbius Visual & Motion Engine
 
-Reqstrata incorporates a hardware-accelerated 3D vector graphics rendering engine implemented directly in Jetpack Compose (`ui/components/mobius/CyberpunkMobiusRenderer.kt`, `MobiusRibbonHeroVisual.kt`, and `MobiusSpaceBackground.kt`).
+Reqtracev incorporates a hardware-accelerated 3D vector graphics rendering engine implemented directly in Jetpack Compose (`ui/components/mobius/CyberpunkMobiusRenderer.kt`, `MobiusRibbonHeroVisual.kt`, and `MobiusSpaceBackground.kt`).
 
 ```
                 +------------------------------------------------+
@@ -358,7 +358,7 @@ Reqstrata incorporates a hardware-accelerated 3D vector graphics rendering engin
 
 ## Artificial Intelligence Engine (Google Gemini Multi-Model Cascade)
 
-Reqstrata integrates Google Generative Language APIs (`v1beta`) through `GeminiApiClient.kt` and `GeminiRetrofitClient.kt`. The system uses structured JSON schemas and a multi-model cascade to balance speed and reasoning depth.
+Reqtracev integrates Google Generative Language APIs (`v1beta`) through `GeminiApiClient.kt` and `GeminiRetrofitClient.kt`. The system uses structured JSON schemas and a multi-model cascade to balance speed and reasoning depth.
 
 ### Model Cascade Hierarchy
 
@@ -376,7 +376,7 @@ graph LR
 1. **`gemini-3.1-pro-preview`**: Reserved for deep architectural reasoning, Architecture Decision Records (ADRs), and complex Change Impact blast radius evaluations.
 2. **`gemini-3.1-flash-lite`**: High-speed endpoint used for structured requirement generation, acceptance criteria extraction, and test suite synthesis.
 3. **`gemini-3.8-flash`**: Alternative high-capacity flash model for conversational system design.
-4. **Deterministic Offline Synthetic Engine**: If an API key is missing or the device is offline, Reqstrata invokes domain-specific rule engines to synthesize complete requirements, architecture components, and test suites with zero downtime.
+4. **Deterministic Offline Synthetic Engine**: If an API key is missing or the device is offline, Reqtracev invokes domain-specific rule engines to synthesize complete requirements, architecture components, and test suites with zero downtime.
 
 ### Core Generative Pipelines
 
@@ -407,7 +407,7 @@ graph LR
 
 ## Local Database Schema & Data Access Layer (Room SQLite)
 
-Reqstrata's local database (`reqstrata.db`) is built on **AndroidX Room v2.6.1**, featuring 20 tables and 14 Data Access Objects (DAOs).
+Reqtracev's local database (`Reqtracev.db`) is built on **AndroidX Room v2.6.1**, featuring 20 tables and 14 Data Access Objects (DAOs).
 
 ### Database Entity Models
 
@@ -545,12 +545,12 @@ interface TraceabilityDao {
 
 ## Cloud Database & Real-Time Background Synchronization (MongoDB Atlas)
 
-Reqstrata connects to MongoDB Atlas using the MongoDB Stitch / Realm HTTP protocol managed through `MongoStitchClient.kt`.
+Reqtracev connects to MongoDB Atlas using the MongoDB Stitch / Realm HTTP protocol managed through `MongoStitchClient.kt`.
 
 ```mermaid
 graph TD
     AppMutation[User Mutation in Compose UI] --> Repo[Domain Repository]
-    Repo -->|Immediate Write| Room[Room Local Database — reqstrata.db]
+    Repo -->|Immediate Write| Room[Room Local Database — Reqtracev.db]
     Room -->|StateFlow Update| UI[UI Updates Reactively]
     Repo -->|Enqueue SyncTask| Queue[ConcurrentLinkedQueue in MongoSyncService]
     Queue -->|Push Asynchronously| Stitch[MongoDB Stitch HTTP Client]
@@ -590,7 +590,7 @@ All collections reside within the `requirement2system` database:
 
 ## Bidirectional Traceability Matrix & Change Impact Analysis Engine
 
-Reqstrata's core capability is **Bidirectional Requirements Traceability**. Every artifact links back to an upstream requirement and forward to downstream implementations and tests.
+Reqtracev's core capability is **Bidirectional Requirements Traceability**. Every artifact links back to an upstream requirement and forward to downstream implementations and tests.
 
 ```
 +-------------------------------------------------------------------------------------------------------------------------+
@@ -741,7 +741,7 @@ traceRepo.createLink(
 
 ## High-Volume Concurrency & Stress Testing Analysis
 
-Reqstrata's access policies and database layers are validated through a dedicated high-volume stress testing suite in `RoleSecurityAndLoadStressTest.kt`:
+Reqtracev's access policies and database layers are validated through a dedicated high-volume stress testing suite in `RoleSecurityAndLoadStressTest.kt`:
 
 1. **500 Concurrent Permission Evaluations**:
    Evaluates 500 concurrent permission requests dispatched via `async(Dispatchers.Default)` across random role and module combinations. Verifies thread-safety, zero race conditions, and an execution threshold of $< 3000\text{ms}$.
@@ -831,8 +831,8 @@ The project enforces aggressive shrinking, optimization, and obfuscation in prod
 -keep class * extends androidx.room.RoomDatabase
 -dontwarn androidx.room.paging.**
 -keep class androidx.room.** { *; }
--keep class com.theoriongd.reqstrata.data.local.entity.** { *; }
--keep class com.theoriongd.reqstrata.data.local.dao.** { *; }
+-keep class com.theoriongd.Reqtracev.data.local.entity.** { *; }
+-keep class com.theoriongd.Reqtracev.data.local.dao.** { *; }
 
 # 2. Retrofit & OkHttp
 -dontwarn retrofit2.**
@@ -854,8 +854,8 @@ The project enforces aggressive shrinking, optimization, and obfuscation in prod
 -keepclasseswithmembers class * {
     @com.squareup.moshi.* <fields>;
 }
--keep class com.theoriongd.reqstrata.data.remote.gemini.** { *; }
--keep class com.theoriongd.reqstrata.domain.model.** { *; }
+-keep class com.theoriongd.Reqtracev.data.remote.gemini.** { *; }
+-keep class com.theoriongd.Reqtracev.domain.model.** { *; }
 
 # 4. Kotlin Coroutines & Jetpack Compose
 -dontwarn kotlinx.coroutines.**
@@ -915,7 +915,7 @@ o:\REQUIREMENT2SYSTEM\
         ├── main/
         │   ├── AndroidManifest.xml   # Manifest declaring application identity and permissions
         │   ├── res/                  # Drawable assets, mipmap launcher icons, color values
-        │   └── java/com/theoriongd/reqstrata/
+        │   └── java/com/TheOrionGD/Reqtracev/
         │       ├── MainActivity.kt   # Single-Activity host rendering the Compose NavHost
         │       ├── data/
         │       │   ├── local/        # Room Database, 20 Entities, 14 DAOs, Converters
@@ -946,7 +946,7 @@ o:\REQUIREMENT2SYSTEM\
         │           │   ├── team/     # Team Directory, Member Details, Role Governance
         │           │   └── testing/  # Test Suites, Execution Runner, Coverage Dashboard
         │           └── theme/        # Color.kt, Theme.kt, Typography.kt (Material 3 Dark Palette)
-        └── test/java/com/theoriongd/reqstrata/
+        └── test/java/com/TheOrionGD/Reqtracev/
             ├── ArchitectureAndTestingSuiteTest.kt            # Component linking and test suite tests
             ├── EndToEndSoftwareLifecycleIntegrationTest.kt    # Full 7-stage persona lifecycle integration
             ├── NavigationAndMongoArchitectureTest.kt         # Route mappings & MongoDB serialization
@@ -960,7 +960,7 @@ o:\REQUIREMENT2SYSTEM\
 
 ## Automated Testing & Verification Suite
 
-Reqstrata includes an automated test suite containing **48 tests** executed via JUnit 4 and Robolectric on Android SDK 34.
+Reqtracev includes an automated test suite containing **48 tests** executed via JUnit 4 and Robolectric on Android SDK 34.
 
 ```
 ========================================================================================
@@ -1020,7 +1020,7 @@ Run all unit and integration tests using Gradle:
 ./gradlew testDebugUnitTest
 
 # Execute a specific test suite
-./gradlew testDebugUnitTest --tests "com.theoriongd.reqstrata.RoleBasedAccessControlAndScopingTest"
+./gradlew testDebugUnitTest --tests "com.theoriongd.Reqtracev.RoleBasedAccessControlAndScopingTest"
 ```
 
 ---
@@ -1035,7 +1035,7 @@ Run all unit and integration tests using Gradle:
 
 ### Environment Variables (`.env`)
 
-Reqstrata utilizes the **Secrets Gradle Plugin** to read configuration keys from a `.env` file at the root of the project and compile them into `BuildConfig`:
+Reqtracev utilizes the **Secrets Gradle Plugin** to read configuration keys from a `.env` file at the root of the project and compile them into `BuildConfig`:
 
 ```env
 # Google Gemini API Key for Generative Synthesis
@@ -1091,4 +1091,4 @@ The resulting signed release APK is generated at:
 ## License
 
 This codebase and all associated modules are proprietary and confidential.  
-Copyright &copy; 2026 TheOrionGD / Reqstrata. All rights reserved.
+Copyright &copy; 2026 TheOrionGD / Reqtracev. All rights reserved.

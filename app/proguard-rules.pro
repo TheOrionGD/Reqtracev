@@ -1,12 +1,12 @@
-# Enterprise Proguard & R8 Shrinking Rules for Reqstrata
+# Enterprise Proguard & R8 Shrinking Rules for Reqtracev
 # Optimizes container and APK/AAB bundle size while preserving reflective serialization
 
 # 1. Room Database
 -keep class * extends androidx.room.RoomDatabase
 -dontwarn androidx.room.paging.**
 -keep class androidx.room.** { *; }
--keep class com.theoriongd.reqstrata.data.local.entity.** { *; }
--keep class com.theoriongd.reqstrata.data.local.dao.** { *; }
+-keep class com.theoriongd.reqtracev.data.local.entity.** { *; }
+-keep class com.theoriongd.reqtracev.data.local.dao.** { *; }
 
 # 2. Retrofit & OkHttp
 -dontwarn retrofit2.**
@@ -28,8 +28,8 @@
 -keepclasseswithmembers class * {
     @com.squareup.moshi.* <fields>;
 }
--keep class com.theoriongd.reqstrata.data.remote.gemini.** { *; }
--keep class com.theoriongd.reqstrata.domain.model.** { *; }
+-keep class com.theoriongd.reqtracev.data.remote.gemini.** { *; }
+-keep class com.theoriongd.reqtracev.domain.model.** { *; }
 
 # 4. Kotlin Coroutines
 -dontwarn kotlinx.coroutines.**

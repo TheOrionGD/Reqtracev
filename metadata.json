@@ -1,6 +1,8 @@
 {
-  "name": "Reqstrata",
+  "name": "Reqtracev",
   "description": "AI-Powered Software Requirements, System Design, Development & Testing Platform",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

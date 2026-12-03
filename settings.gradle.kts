@@ -20,6 +20,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Reqstrata"
+rootProject.name = "Reqtracev"
 
 include(":app")
