@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+  <rect width="1400" height="760" fill="#0B1020"/>
+  <g font-family="Segoe UI, Arial" text-anchor="middle">
+    <rect x="80" y="80" width="1240" height="130" rx="18" fill="#172033" stroke="#00F0FF" stroke-width="3"/>
+    <text x="700" y="125" fill="#F8F6F0" font-size="34" font-weight="700">Presentation: Jetpack Compose + Navigation</text>
+    <text x="700" y="170" fill="#D4AF77" font-size="24">42 route destinations • role-specific dashboards • Material 3 • Möbius Canvas renderer</text>
+
+    <rect x="80" y="290" width="1240" height="130" rx="18" fill="#172033" stroke="#A855F7" stroke-width="3"/>
+    <text x="700" y="335" fill="#F8F6F0" font-size="34" font-weight="700">Domain &amp; State: MainViewModel + Authorization</text>
+    <text x="700" y="380" fill="#D4AF77" font-size="24">Project RBAC • 5 roles • 16 modules • StateFlow • lifecycle operations</text>
+
+    <rect x="80" y="500" width="760" height="150" rx="18" fill="#172033" stroke="#EC4899" stroke-width="3"/>
+    <text x="460" y="545" fill="#F8F6F0" font-size="32" font-weight="700">Local Data</text>
+    <text x="460" y="590" fill="#D4AF77" font-size="24">Room SQLite • 20 entities • repositories • DAOs</text>
+
+    <rect x="900" y="500" width="420" height="150" rx="18" fill="#172033" stroke="#C9A227" stroke-width="3"/>
+    <text x="1110" y="545" fill="#F8F6F0" font-size="32" font-weight="700">Remote Services</text>
+    <text x="1110" y="590" fill="#D4AF77" font-size="22">Gemini REST • MongoDB configuration</text>
+
+    <path d="M700 210 L700 290" stroke="#F8F6F0" stroke-width="5"/>
+    <path d="M700 420 L700 500" stroke="#F8F6F0" stroke-width="5"/>
+    <path d="M820 420 L1110 500" stroke="#F8F6F0" stroke-width="5"/>
+  </g>
+</svg>
